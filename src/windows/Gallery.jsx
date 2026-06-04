@@ -30,7 +30,7 @@ const Gallery = () => {
                   icon: "/images/image.png", 
                   kind: "file",
                   fileType: "img",
-                  imageURL: img, 
+                  imageUrl: img, 
                 })
               }
             >

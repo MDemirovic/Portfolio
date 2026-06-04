@@ -1,6 +1,6 @@
 import { WindowControls } from "#components";
 import WindowWrapper from "#hoc/WindowWrapper";
-import { Download, DownloadIcon } from "lucide-react";
+import { Download } from "lucide-react";
 import { Document, Page, pdfjs } from 'react-pdf';
 
 import 'react-pdf/dist/Page/AnnotationLayer.css';
@@ -26,8 +26,8 @@ const Resume = () => {
                     <Download className="icon" />
                 </a>
             </div>
-            <Document file="/public/files/resume.pdf">
-                <Page pageNumber={1} renderTextLayer renderAnnotaionLayer />
+            <Document file="/files/resume.pdf">
+                <Page pageNumber={1} renderTextLayer renderAnnotationLayer />
             </Document>
         </>
     );

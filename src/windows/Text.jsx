@@ -1,4 +1,4 @@
-import React, { use } from 'react'
+import React from 'react'
 import WindowWrapper from '#hoc/WindowWrapper';
 import { WindowControls } from '#components';
 import useWindowStore from '#store/window';

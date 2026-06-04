@@ -84,5 +84,5 @@ const Finder = () => {
     );
 };
 
-const finderWindow = WindowWrapper(Finder, 'finder'); 
-export default finderWindow;
+const FinderWindow = WindowWrapper(Finder, "finder");
+export default FinderWindow;

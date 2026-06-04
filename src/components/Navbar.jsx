@@ -13,7 +13,7 @@ const Navbar = () => {
     <nav>
         
         <div>
-            <img src="/public/images/logo.svg" alt="logo"></img>
+            <img src="/images/logo.svg" alt="logo"></img>
             <p className="font-bold">Marko's Portfolio</p>
 
             <ul>

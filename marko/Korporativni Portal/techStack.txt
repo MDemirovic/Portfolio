@@ -1,0 +1,1 @@
+laravel, php fillament, vue, lokalna postgres databaza runnana u docker contejneru, openclaw automatizacija koja prolazi kroz 85 linkova dva puta dnevno i na osnovu kriterija sprema podatke u databazu koju onda moje sučelje prikazuje poput internog portala. povezano na telegram koji nakon svakog runa prikazuje kratak info.
