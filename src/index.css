@@ -297,11 +297,23 @@ body {
   }
 
   #resume {
-    @apply w-fit h-fit absolute top-16 left-7/12 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
+    @apply w-[960px] max-w-[94vw] max-h-[88vh] absolute top-12 left-1/2 -translate-x-1/2 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
 
     #window-header {
       h2 {
         @apply font-bold text-sm text-center flex-1;
+      }
+    }
+
+    .resume-viewer {
+      @apply max-h-[82vh] overflow-auto bg-gray-100 p-4;
+
+      .react-pdf__Document {
+        @apply flex flex-col gap-4 items-center;
+      }
+
+      .react-pdf__Page {
+        @apply shadow-md bg-white;
       }
     }
   }
