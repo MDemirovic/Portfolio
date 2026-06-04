@@ -9,7 +9,8 @@ export const WindowWrapper = (Component, windowKey) => {
    
     const Wrapped = (props) => {
         const { focusWindow, windows } = useWindowStore();
-        const { isOpen, zIndex } = windows[windowKey];
+        const { isOpen, zIndex, data } = windows[windowKey];
+        const isCompactImageWindow = windowKey === "imgfile" && data?.windowSize === "compact";
         const ref = useRef(null);
  
         useGSAP(() => {
@@ -39,7 +40,7 @@ export const WindowWrapper = (Component, windowKey) => {
         <section id={windowKey} 
         ref={ref} 
         style={{zIndex}} 
-        className="absolute">
+        className={`absolute ${isCompactImageWindow ? "compact-image-window" : ""}`}>
 
         <Component {...props} />
     

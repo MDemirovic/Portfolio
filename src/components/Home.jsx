@@ -7,6 +7,8 @@ import useWindowStore from '#store/window';
 import useLocationStore from '#store/location';
 
 const projects = locations.work?.children ?? [];
+const toTestId = (value) =>
+  String(value).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
 const Home = () => {
     const {setActiveLocation} = useLocationStore();
@@ -27,6 +29,7 @@ const Home = () => {
                 <li 
                 key={project.id} 
                 className={clsx("group folder", project.windowPosition)} 
+                data-testid={`desktop-folder-${toTestId(project.name)}`}
                 onClick={()=> handleOpenProjectFinder(project)}
                 >
                     

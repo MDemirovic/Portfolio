@@ -6,10 +6,14 @@ export const WindowControls = ({target}) => {
     return (
         <div id="window-controls">
     
-        <div className="close" onClick={() => closeWindow(target)}
+        <div
+            className="close"
+            role="button"
+            aria-label={`Close ${target}`}
+            onClick={() => closeWindow(target)}
             />
-        <div className="minimize" />
-        <div className="maximize" />
+        <div className="minimize" aria-hidden="true" />
+        <div className="maximize" aria-hidden="true" />
         
         </div>
     );

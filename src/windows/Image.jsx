@@ -11,7 +11,8 @@ const Image = () => {
 
     if(!data) return null;
 
-    const { name, imageUrl} = data;
+    const { name, imageUrl, windowSize } = data;
+    const isCompact = windowSize === "compact";
 
   return (
     <>
@@ -22,11 +23,11 @@ const Image = () => {
     
     <div className='preview'>
         {imageUrl ? (
-            <div className='w-full'>
+            <div className={isCompact ? 'w-fit' : 'w-full'}>
                 <img
                 src={imageUrl}
                 alt={name}
-                className='w-full h-auto object-contain rounded'
+                className={isCompact ? 'w-auto max-h-[72vh] object-contain rounded' : 'w-full h-auto object-contain rounded'}
                     />
                 </div>
         ): null}

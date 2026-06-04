@@ -371,7 +371,7 @@ body {
   }
 
   #imgfile {
-    @apply w-[900px] max-w-[92vw] absolute top-24 left-1/2 -translate-x-1/2 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
+    @apply w-[1100px] max-w-[94vw] absolute top-16 left-1/2 -translate-x-1/2 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
 
     #window-header {
       p {
@@ -380,11 +380,19 @@ body {
     }
 
     .preview {
-      @apply p-3 bg-gray-200 max-h-[82vh] overflow-auto;
+      @apply p-3 bg-gray-200 max-h-[86vh] overflow-auto;
 
       img {
         @apply w-full h-auto object-contain object-center;
       }
+    }
+  }
+
+  #imgfile.compact-image-window {
+    @apply w-fit max-w-[88vw] top-16;
+
+    .preview {
+      @apply max-h-[78vh] overflow-hidden flex-center;
     }
   }
 
