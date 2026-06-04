@@ -51,7 +51,7 @@ const dockApps = [
   },
   {
     id: "safari",
-    name: "Notes",
+    name: "RIExpo",
     icon: "safari.png",
     canOpen: true,
   },

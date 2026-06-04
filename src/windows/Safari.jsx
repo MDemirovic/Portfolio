@@ -1,8 +1,19 @@
 import { WindowControls } from "#components";
-import { blogPosts } from "#constants";
 import WindowWrapper from "#hoc/WindowWrapper";
-import { ChevronRight, ChevronLeft, PanelLeft, Share, ShieldHalf, Search, Copy, Plus, MoveRight } from "lucide-react";
+import { ChevronRight, ChevronLeft, PanelLeft, Share, ShieldHalf, Search, Copy, Plus } from "lucide-react";
 
+const riexpoImages = [
+    {
+        id: "riexpo-3",
+        src: "/images/riexpo-3.jpg",
+        alt: "VR equipment and laptops prepared for the RIExpo 2026 booth",
+    },
+    {
+        id: "riexpo-2",
+        src: "/images/riexpo-2.jpg",
+        alt: "RIExpo 2026 VR headset demonstration at the Prigoda stand",
+    },
+];
 
 const Safari = () => {
     return (
@@ -30,25 +41,27 @@ const Safari = () => {
                         </div>
         </div>
         
-        <div className="blog" >
-            <h2> My thoughts</h2>
-            <div className="space-y-8">
-                {blogPosts.map(( { id,image,title,date,link } ) => (
-                    <div key={id} className="blog-post">
-                        <div className="col-span-2">
-                            <img src={image} alt={title} />
-                        </div>
+        <div className="blog riexpo" >
+            <p className="eyebrow">Staff / VR support / PGZ innovation showcase</p>
+            <h2>RIExpo 2026</h2>
 
-                        <div className="content">
-                            <p>{date}</p>
-                            <h3>{title}</h3>
-                            <a href={link} target="_blank" rel="noopener noreferrer">
-                                Checkout the full post <MoveRight className="icon-hover"/>
-                            </a>
-                        </div>
+            <div className="summary">
+                <p>
+                    I participated as staff and technical support at RIExpo 2026, helping Prigoda
+                    and representatives from Adricom present VR innovation projects for the
+                    development of Primorje-Gorski Kotar County.
+                </p>
+                <p>
+                    My role included setting up equipment, preparing demos, maintaining the VR
+                    system during presentations, and making sure the experience stayed stable for
+                    visitors throughout the event.
+                </p>
+            </div>
 
-                    </div>
-                ))};
+            <div className="riexpo-gallery">
+                {riexpoImages.map(({ id, src, alt }) => (
+                    <img key={id} src={src} alt={alt} loading="lazy" />
+                ))}
             </div>
         </div>
         </>

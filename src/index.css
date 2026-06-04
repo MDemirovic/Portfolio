@@ -130,7 +130,7 @@ body {
     }
 
     .blog {
-      @apply bg-white p-10 max-w-3xl mx-auto;
+      @apply bg-white p-8 max-w-4xl mx-auto;
 
       h2 {
         @apply text-xl font-bold text-pink-600 mb-10;
@@ -157,6 +157,30 @@ body {
           a {
             @apply text-blue-600 text-xs hover:underline flex items-center gap-3;
           }
+        }
+      }
+    }
+
+    .riexpo {
+      @apply space-y-6;
+
+      .eyebrow {
+        @apply text-xs font-semibold uppercase tracking-wider text-blue-600;
+      }
+
+      h2 {
+        @apply text-3xl text-gray-900 mb-0;
+      }
+
+      .summary {
+        @apply space-y-3 text-sm leading-6 text-gray-700;
+      }
+
+      .riexpo-gallery {
+        @apply grid grid-cols-2 gap-4;
+
+        img {
+          @apply h-96 w-full rounded-lg object-cover shadow-sm;
         }
       }
     }
