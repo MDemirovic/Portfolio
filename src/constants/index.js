@@ -85,82 +85,51 @@ const dockApps = [
 
 ];
 
-const blogPosts = [
-  {
-    id: 1,
-    date: "Portfolio note",
-    title: "How I rebuilt this desktop-style portfolio in React",
-    image: "/images/blog1.png",
-    link: "https://github.com/Dema2101",
-  },
-  {
-    id: 2,
-    date: "Project note",
-    title: "What I focus on when building clean frontend interfaces",
-    image: "/images/blog2.png",
-    link: "https://github.com/Dema2101",
-  },
-  {
-    id: 3,
-    date: "Learning note",
-    title: "A short log of tools and patterns I am improving",
-    image: "/images/blog3.png",
-    link: "https://github.com/Dema2101",
-  },
-];
-
 const techStack = [
   {
     category: "Frontend",
-    items: ["HTML", "Next.js", "React"],
+    items: ["React", "TypeScript", "JavaScript", "Vue", "Vite"],
   },
  
   {
-    category: "Styling",
-    items: ["Tailwind CSS", "Sass", "CSS"],
+    category: "UI / Styling",
+    items: ["Tailwind CSS", "Filament", "GSAP", "Lucide React"],
   },
   {
     category: "Backend",
-    items: ["Node.js", "Express", "NestJS", "Hono"],
+    items: ["Node.js", "Express", "Laravel", "PHP"],
   },
   {
     category: "Database",
-    items: ["MongoDB", "PostgreSQL"],
+    items: ["MongoDB", "PostgreSQL", "Neon"],
   },
   {
-    category: "Dev Tools",
-    items: ["Git", "GitHub"],
+    category: "AI / DevOps",
+    items: ["Docker", "Git", "GitHub", "Render", "RAG", "OCR", "OpenClaw"],
   },
 ];
 
 const socials = [
   {
     id: 1,
-    text: "Github",
+    text: "GitHub",
     icon: "/icons/github.svg",
     bg: "#f4656b",
-    link: "https://github.com/Dema2101",
+    link: "https://github.com/MDemirovic",
   },
   {
     id: 2,
-    text: "Email",
+    text: "Send message",
     icon: "/icons/atom.svg",
     bg: "#4bcb63",
-    link: "mailto:demirovicmarko10@gmail.com",
+    link: "mailto:demirovicmarko10@gmail.com?subject=Portfolio%20contact&body=Hi%20Marko%2C%0D%0A%0D%0AI%20saw%20your%20portfolio%20and%20wanted%20to%20contact%20you.%0D%0A",
   },
   {
     id: 3,
-    text: "Resume",
-    icon: "/icons/twitter.svg",
-    bg: "#ff866b",
-    link: "/files/resume.pdf",
-  },
-  {
-    id: 4,
     text: "LinkedIn",
     icon: "/icons/linkedin.svg",
     bg: "#05b6f6",
-    link: "https://www.linkedin.com/",
+    link: "https://www.linkedin.com/in/marko-demirovic-b588133a1/?skipRedirect=true",
   },
 ];
 
@@ -195,19 +164,15 @@ const photosLinks = [
 const gallery = [
   {
     id: 1,
-    img: "/images/gal1.png",
+    img: "/images/gallery-1.png",
   },
   {
     id: 2,
-    img: "/images/gal2.png",
+    img: "/images/gallery-2.png",
   },
   {
     id: 3,
-    img: "/images/gal3.png",
-  },
-  {
-    id: 4,
-    img: "/images/gal4.png",
+    img: "/images/gallery-meme1.jpeg",
   },
 ];
 
@@ -215,7 +180,6 @@ export {
   navLinks,
   navIcons,
   dockApps,
-  blogPosts,
   techStack,
   socials,
   photosLinks,
@@ -392,7 +356,7 @@ const WORK_LOCATION = {
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
-          position: "top-16 right-14",
+          position: "top-6 right-24",
           imageUrl: "/images/klett-user-management.png",
         },
         {
@@ -401,63 +365,10 @@ const WORK_LOCATION = {
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
-          position: "top-60 right-14",
+          position: "top-46 right-14",
           imageUrl: "/images/klett-telegram-automation.jpg",
           windowSize: "compact",
         },
-      ],
-    },
-  ],
-};
-
-const ABOUT_LOCATION = {
-  id: 2,
-  type: "about",
-  name: "About me",
-  icon: "/icons/info.svg",
-  kind: "folder",
-  children: [
-    {
-      id: 1,
-      name: "me.png",
-      icon: "/images/image.png",
-      kind: "file",
-      fileType: "img",
-      position: "top-10 left-5",
-      imageUrl: "/images/profile-1.jpg",
-    },
-    {
-      id: 2,
-      name: "casual-me.png",
-      icon: "/images/image.png",
-      kind: "file",
-      fileType: "img",
-      position: "top-28 right-72",
-      imageUrl: "/images/profile-2.jpg",
-    },
-    {
-      id: 3,
-      name: "conference-me.png",
-      icon: "/images/image.png",
-      kind: "file",
-      fileType: "img",
-      position: "top-52 left-80",
-      imageUrl: "/images/profile-3.jpeg",
-    },
-    {
-      id: 4,
-      name: "about-me.txt",
-      icon: "/images/txt.png",
-      kind: "file",
-      fileType: "txt",
-      position: "top-60 left-5",
-      subtitle: "Meet the Developer Behind the Code",
-      image: "/images/profile-1.jpg",
-      description: [
-        "Hi, I'm Marko, a developer building practical web interfaces with React, JavaScript, and modern frontend tools.",
-        "I care about clean layouts, readable code, responsive behavior, and small details that make an app feel easier to use.",
-        "This portfolio is being rebuilt around my own projects, screenshots, writing, and contact links.",
-        "The final version should feel personal, polished, and clearly separate from the original tutorial code.",
       ],
     },
   ],
@@ -491,28 +402,29 @@ const TRASH_LOCATION = {
   children: [
     {
       id: 1,
-      name: "trash1.png",
+      name: "trash1.jpg",
       icon: "/images/image.png",
       kind: "file",
       fileType: "img",
       position: "top-10 left-10",
-      imageUrl: "/images/trash-1.png",
+      imageUrl: "/images/trash-1.jpg",
+      windowSize: "compact",
     },
     {
       id: 2,
-      name: "trash2.png",
+      name: "trash2.jpg",
       icon: "/images/image.png",
       kind: "file",
       fileType: "img",
       position: "top-40 left-80",
-      imageUrl: "/images/trash-2.png",
+      imageUrl: "/images/trash-2.jpg",
+      windowSize: "compact",
     },
   ],
 };
 
 export const locations = {
   work: WORK_LOCATION,
-  about: ABOUT_LOCATION,
   resume: RESUME_LOCATION,
   trash: TRASH_LOCATION,
 };

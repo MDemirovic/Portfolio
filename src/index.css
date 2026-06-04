@@ -209,11 +209,11 @@ body {
           }
 
           h3 {
-            @apply font-semibold text-[#00A154] w-32 ms-5;
+            @apply font-semibold text-[#00A154] w-32 ms-5 flex-none;
           }
 
           ul {
-            @apply flex items-center gap-3;
+            @apply flex flex-wrap items-center gap-x-3 gap-y-1;
           }
         }
       }
@@ -244,13 +244,13 @@ body {
     }
 
     ul {
-      @apply flex items-center gap-3;
+      @apply grid grid-cols-3 gap-3;
 
       li {
-        @apply rounded-lg p-3 w-60 hover:-translate-y-0.5 hover:scale-105 origin-center transition-all duration-300;
+        @apply rounded-lg p-3 w-40 hover:-translate-y-0.5 hover:scale-105 origin-center transition-all duration-300;
 
         a {
-          @apply space-y-5;
+          @apply space-y-5 block;
         }
 
         p {
@@ -293,7 +293,7 @@ body {
       @apply p-5;
 
       ul {
-        @apply grid grid-cols-5 grid-rows-5 gap-2.5;
+        @apply grid grid-cols-2 grid-rows-2 gap-2.5 h-[34rem];
 
         li {
           img {
@@ -301,19 +301,19 @@ body {
           }
 
           &:first-child {
-            @apply row-start-1 row-span-3 col-start-1 col-span-3;
+            @apply row-start-1 row-span-2 col-start-1 col-span-1;
           }
 
           &:nth-child(2) {
-            @apply row-start-1 row-span-3 col-start-4 col-span-2;
+            @apply row-start-1 row-span-1 col-start-2 col-span-1;
           }
 
           &:nth-child(3) {
-            @apply row-start-4 row-span-2 col-start-3 col-span-3;
-          }
+            @apply row-start-2 row-span-1 col-start-2 col-span-1;
 
-          &:last-child {
-            @apply row-start-4 row-span-2 col-start-1 col-span-2;
+            img {
+              @apply object-contain bg-gray-100;
+            }
           }
         }
       }

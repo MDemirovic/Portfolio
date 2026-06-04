@@ -13,17 +13,16 @@ const Contact = () => {
 
       <div className="p-5 space-y-5">
         <img
-          src="/images/profile-2.jpg"
+          src="/images/marko-contact.jpg"
           alt="Marko"
           className="w-20 rounded-full"
         />
         <h3>Let's connect</h3>
-        <p>Frontend developer focused on clean, practical web experiences.</p>
         <p>
-          <a href="mailto:demirovicmarko10@gmail.com">
-            demirovicmarko10@gmail.com
-          </a>
+          I am Marko Demirovic, a junior developer focused on practical web
+          applications, clean interfaces, and useful AI integrations.
         </p>
+
         <ul>
           {socials.map(({ id, bg, link, icon, text }) => (
             <li key={id} style={{ backgroundColor: bg }}>
