@@ -371,7 +371,7 @@ body {
   }
 
   #imgfile {
-    @apply w-xl absolute top-40 left-2/12 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
+    @apply w-[900px] max-w-[92vw] absolute top-24 left-1/2 -translate-x-1/2 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
 
     #window-header {
       p {
@@ -380,10 +380,10 @@ body {
     }
 
     .preview {
-      @apply p-2 bg-gray-200 max-h-[70vh];
+      @apply p-3 bg-gray-200 max-h-[82vh] overflow-auto;
 
       img {
-        @apply w-full h-fit object-contain object-center;
+        @apply w-full h-auto object-contain object-center;
       }
     }
   }

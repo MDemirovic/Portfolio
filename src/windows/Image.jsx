@@ -20,13 +20,13 @@ const Image = () => {
         <h2>{name}</h2>
     </div>
     
-    <div className='p-5 bg-white'>
+    <div className='preview'>
         {imageUrl ? (
             <div className='w-full'>
                 <img
                 src={imageUrl}
                 alt={name}
-                className='w-full h-auto max-h-[70vh] object-contain rounded'
+                className='w-full h-auto object-contain rounded'
                     />
                 </div>
         ): null}
