@@ -360,6 +360,14 @@ body {
         }
       }
     }
+
+    .project-folder-grid {
+      @apply grid grid-cols-3 content-start justify-items-center gap-x-10 gap-y-6 p-10;
+
+      li {
+        @apply static;
+      }
+    }
   }
 
   #txtfile {

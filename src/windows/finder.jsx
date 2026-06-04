@@ -65,10 +65,10 @@ const Finder = () => {
 
         </div>
 
-        <ul className='content'>
+        <ul className={clsx('content', activeLocation?.type === "work" && "project-folder-grid")}>
         {activeLocation?.children.map((item) => (
             <li key={item.id} 
-                className={item.position}
+                className={activeLocation?.type === "work" ? "" : item.position}
                 data-testid={`finder-item-${toTestId(item.name)}`}
                 onClick={()=> openItem(item)}
             >
