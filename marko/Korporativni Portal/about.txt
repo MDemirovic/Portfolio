@@ -1,4 +1,0 @@
-Ja sam sam napravio cijeli ovaj projekt, nisam bio dio tima nego sam! 
-Interni Profil Klett portal za pregled i upravljanje člancima sa priloženih linkova.  Korisnici se mogu registrirati i prijaviti, a admin im dodjeljuje uloge poput admin, uprava ili zaposlenik.
-
-Admin role omogućuje pregled članaka na čekanju, odobravanje članaka i odabir publike kojoj će se prikazati. Korisnici iz uprave i zaposlenici nakon prijave vide portal prilagođen svojoj ulozi, s člancima koji su im namijenjeni.

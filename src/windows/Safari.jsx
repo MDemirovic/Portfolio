@@ -41,7 +41,7 @@ const Safari = () => {
                         </div>
         </div>
         
-        <div className="blog riexpo" >
+        <div className="riexpo-page" >
             <p className="eyebrow">Staff / VR support / PGZ innovation showcase</p>
             <h2>RIExpo 2026</h2>
 

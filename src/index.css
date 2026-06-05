@@ -79,7 +79,7 @@ body {
   }
 
   #dock {
-    @apply absolute bottom-5 left-1/2 -translate-x-1/2 z-50 select-none max-sm:hidden;
+    @apply absolute bottom-5 left-1/2 -translate-x-1/2 z-[2147483647] select-none max-sm:hidden;
 
     .dock-container {
       @apply bg-white/20 backdrop-blur-md justify-between rounded-2xl p-1.5 flex items-end gap-1.5;
@@ -129,39 +129,8 @@ body {
       }
     }
 
-    .blog {
+    .riexpo-page {
       @apply bg-white p-8 max-w-4xl mx-auto;
-
-      h2 {
-        @apply text-xl font-bold text-pink-600 mb-10;
-      }
-
-      .blog-post {
-        @apply grid grid-cols-12 space-x-5;
-
-        img {
-          @apply size-full rounded-md object-cover;
-        }
-
-        .content {
-          @apply col-span-10 space-y-3;
-
-          p {
-            @apply text-xs text-gray-500;
-          }
-
-          h3 {
-            @apply font-semibold text-base text-gray-800;
-          }
-
-          a {
-            @apply text-blue-600 text-xs hover:underline flex items-center gap-3;
-          }
-        }
-      }
-    }
-
-    .riexpo {
       @apply space-y-6;
 
       .eyebrow {
@@ -319,9 +288,12 @@ body {
       }
     }
   }
-
   #resume {
-    @apply w-[960px] max-w-[94vw] max-h-[88vh] absolute top-12 left-1/2 -translate-x-1/2 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
+    @apply pointer-events-none w-[960px] max-w-[94vw] max-h-[88vh] absolute top-12 left-1/2 -translate-x-1/2 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
+
+    > * {
+      @apply pointer-events-auto;
+    }
 
     #window-header {
       h2 {
