@@ -33,7 +33,7 @@ const Home = () => {
                 onClick={()=> handleOpenProjectFinder(project)}
                 >
                     
-                <img src='/images/folder.png' alt={project.name} />
+                <img src='images/folder.png' alt={project.name} />
                 <p>{project.name}</p>
                 </li>
             ))};

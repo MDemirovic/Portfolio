@@ -21,7 +21,7 @@ const Resume = () => {
                 <WindowControls target={"resume"} />
                 <h2>Marko_Demirovic_CV.pdf</h2>
                 <a 
-                href="/files/Marko_Demirovic_CV.pdf"
+                href="files/Marko_Demirovic_CV.pdf"
                 download 
                 className="cursor-pointer"
                 title="Download resume"
@@ -31,7 +31,7 @@ const Resume = () => {
             </div>
             <div className="resume-viewer">
                 <Document
-                    file="/files/Marko_Demirovic_CV.pdf"
+                    file="files/Marko_Demirovic_CV.pdf"
                     onLoadSuccess={({ numPages: loadedPages }) => setNumPages(loadedPages)}
                 >
                     {Array.from({ length: numPages }, (_, index) => (

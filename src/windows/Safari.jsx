@@ -5,12 +5,12 @@ import { ChevronRight, ChevronLeft, PanelLeft, Share, ShieldHalf, Search, Copy, 
 const riexpoImages = [
     {
         id: "riexpo-3",
-        src: "/images/riexpo-3.jpg",
+        src: "images/riexpo-3.jpg",
         alt: "VR equipment and laptops prepared for the RIExpo 2026 booth",
     },
     {
         id: "riexpo-2",
-        src: "/images/riexpo-2.jpg",
+        src: "images/riexpo-2.jpg",
         alt: "RIExpo 2026 VR headset demonstration at the Prigoda stand",
     },
 ];
