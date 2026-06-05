@@ -2,7 +2,7 @@
 
 Personal desktop-style portfolio built with React, Vite, Tailwind CSS, Zustand, GSAP, and React PDF.
 
-The site presents my projects, resume, contact links, skills, RIExpo participation, and a small gallery through a macOS-inspired interface.
+The site presents my projects, resume, contact links, skills, Expo participation, and a small gallery through a macOS-inspired interface.
 
 ## Main Sections
 
