@@ -26,6 +26,7 @@ const Image = () => {
             <div className={isCompact ? 'w-fit' : 'w-full'}>
                 <img
                 src={imageUrl}
+                style={data.cropTop ? { clipPath: `inset(${data.cropTop} 0 0)` } : undefined}
                 alt={name}
                 className={isCompact ? 'w-auto max-h-[72vh] object-contain rounded' : 'w-full h-auto object-contain rounded'}
                     />

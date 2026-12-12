@@ -6,7 +6,7 @@ The site presents my projects, resume, contact links, skills, Expo participation
 
 ## Main Sections
 
-- Projects: Hidrokop HP Auto, SIBOlytics, and Interni portal Klett
+- Projects: Hidrokop HP Auto, SIBOlytics, and Interni portal
 - Resume: PDF viewer for `Marko_Demirovic_CV.pdf`
 - RIExpo: short event note with VR support photos
 - Gallery: personal photos and media
